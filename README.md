@@ -1,25 +1,17 @@
-👋 Hi, I'm Albert Lucas
+# Hi, I'm Albert Lucas
 
-🎓 Computer Science Student @ Washington State University (Expected Graduation: Dec 2023)
-🧠 Passionate about systems programming and data manipulation
+I'm a Computer Science graduate from Washington State University and a Laser Production Technician at SpaceX, where I build, test, and troubleshoot electro-optical hardware for Starlink. I'm interested in systems programming, hardware test automation, and software that works directly with devices.
 
-💼 Previous Experience:
-   - Software Engineer In Test Intern at Emprata (May 2023 - Aug 2023)
-   - Cpt_S 360 Teaching Assistant (Aug 2023 - Dec 2023)
+## Selected projects
 
-🚀 Projects:
-   - Yelp-like Database Application
-   - Slate for Mules (Cross-platform web app)
-   - Linux EXT2 File System
+- **EXT2 File System (C, Linux)** — Implemented file and directory operations on a disk image and debugged double-indirect block traversal.
+- **[Yelp Dataset Database Application](https://github.com/AlbertLuca/Yelp-like-Database-Application) (Python, PostgreSQL, PyQt)** — Built a desktop application for exploring Yelp businesses and reviews through SQL queries and filters.
+- **Slate for Mules (Flutter, BLoC)** — Contributed unit tests and technical documentation to a shared application codebase.
 
-🔧 Skills:
-   - Languages: C, C++, JavaScript, SQL, Python, Bash
-   - Technologies: Git, Visual Studio, Rider, Windows, OSX, Linux
-   - Certifications: CompTIA Security+
+## Experience
 
-🤝 Leadership:
-   - AAPI Mentor @ WSU
-   - Sergeant At Arms, Filipino Student American Association
-   - Various roles @ Lambda Phi Epsilon International Fraternity Inc.
+- **SpaceX — Laser Production Technician:** Set up optical and electrical tests, verify calibration, and troubleshoot hardware alongside engineers.
+- **Emprata — Software Engineer in Test Intern:** Used JavaScript and PostgreSQL to test application behavior and investigate data discrepancies.
+- **Washington State University — Systems Programming Teaching Assistant:** Helped students debug C and Unix/Linux assignments.
 
-🌟 Always eager to learn and explore new opportunities in software engineering. Let's connect and collaborate!
+[LinkedIn](https://www.linkedin.com/in/allbert)
